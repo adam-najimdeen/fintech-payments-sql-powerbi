@@ -1,0 +1,18 @@
+# Regenerable database & large raw exports (run `python -m src.generate_data` to rebuild)
+data/payflow.db
+data/raw/
+data/powerbi_star_schema/
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Power BI Desktop temporary files
+*.pbit.tmp
+~$*.xlsx
+.DS_Store
+Thumbs.db

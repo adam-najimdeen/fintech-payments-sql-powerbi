@@ -1,0 +1,9 @@
+business_category,successful_txns,successful_gmv_usd,total_disputes,dispute_rate_pct,lost_disputes,won_disputes,open_disputes,win_rate_pct,chargeback_loss_usd,loss_rate_bps,share_of_total_loss_pct
+Digital Goods,5958,233650.38,180,3.02,112,41,27,26.8,4605.08,197.09,17.8
+Travel & Ticketing,5642,799581.58,183,3.24,117,46,20,28.22,15584.29,194.91,60.24
+Logistics,6043,382467.43,70,1.16,22,33,15,60.0,1306.32,34.16,5.05
+Retail,10840,561464.0,119,1.1,37,61,21,62.24,1862.71,33.18,7.2
+Food & Delivery,8550,197829.35,75,0.88,26,39,10,60.0,645.2,32.61,2.49
+Utilities,3456,121573.42,15,0.43,8,5,2,38.46,245.34,20.18,0.95
+Education,5841,615596.02,30,0.51,11,16,3,59.26,1013.63,16.47,3.92
+Healthcare,4893,379863.58,18,0.37,9,6,3,40.0,608.68,16.02,2.35

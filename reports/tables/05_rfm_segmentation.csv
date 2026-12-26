@@ -1,0 +1,6 @@
+segment,merchant_count,merchant_share_pct,avg_recency_days,avg_frequency,total_gmv_usd,gmv_share_pct,net_fee_revenue_usd
+Champions,208,34.67,23.8,206.2,2811265.38,85.4,36322.13
+At-Risk High Value,96,16.0,383.9,52.1,316390.49,9.61,5236.27
+Dormant,204,34.0,356.3,10.3,99090.42,3.01,1805.27
+Loyal Growth,61,10.17,81.2,17.0,57389.76,1.74,1044.17
+Needs Activation,31,5.17,88.9,6.5,7889.71,0.24,147.6

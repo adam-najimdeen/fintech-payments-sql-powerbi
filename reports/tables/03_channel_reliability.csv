@@ -1,0 +1,5 @@
+payment_channel,total_txns,txn_share_pct,successful_txns,successful_gmv_usd,gmv_share_pct,net_fee_revenue_usd,success_rate_pct,failure_rate_pct,avg_ticket_usd,avg_processing_ms,top_failure_reason,top_failure_count
+Card,24659,44.03,22760,1471996.63,44.71,19914.82,92.3,7.7,64.67,1790.0,INSUFFICIENT_FUNDS,677
+Bank Transfer,15766,28.15,14959,956971.56,29.07,12938.64,94.88,5.12,63.97,1891.0,BANK_SWITCH_DELAY,328
+Mobile Wallet,7721,13.79,7181,463617.92,14.08,6296.54,93.01,6.99,64.56,1463.0,INSUFFICIENT_FUNDS,218
+USSD,7855,14.03,6323,399439.65,12.13,5405.44,80.5,19.5,63.17,4559.0,SESSION_TIMEOUT,691

@@ -1,0 +1,48 @@
+{
+  "portfolio_totals": {
+    "total_transactions": 56001,
+    "successful_transactions": 51223,
+    "overall_success_rate_pct": 91.47,
+    "total_gmv_usd": 3292025.76,
+    "total_net_fee_revenue_usd": 44555.44
+  },
+  "test_1_channel_vs_outcome": {
+    "test": "Chi-Square Test of Independence",
+    "chi2_statistic": 1492.2,
+    "dof": 3,
+    "p_value": 0.0,
+    "ussd_failure_rate_pct": 19.5,
+    "bank_transfer_failure_rate_pct": 5.12,
+    "ussd_vs_bank_relative_risk": 3.81
+  },
+  "test_2_card_outage_aug_2026": {
+    "window": "2026-08-10 to 2026-08-21",
+    "outage_txns": 532,
+    "normal_txns": 24127,
+    "outage_failure_rate_pct": 29.89,
+    "normal_failure_rate_pct": 7.21,
+    "failure_rate_lift_pp": 22.68,
+    "chi2_statistic": 373.35,
+    "chi2_p_value": 3.491505204821798e-83,
+    "outage_median_ms": 7037.0,
+    "normal_median_ms": 1647.0,
+    "mann_whitney_u": 12834876.0,
+    "mann_whitney_p_value": 0.0,
+    "estimated_excess_failed_txns": 120.6,
+    "estimated_lost_gmv_usd": 7811.9,
+    "estimated_lost_fee_revenue_usd": 105.72
+  },
+  "test_3_category_dispute_risk": {
+    "test": "Chi-Square Test of Independence",
+    "high_risk_categories": [
+      "Digital Goods",
+      "Travel & Ticketing"
+    ],
+    "high_risk_dispute_rate_pct": 3.13,
+    "other_dispute_rate_pct": 0.83,
+    "relative_risk_ratio": 3.79,
+    "chi2_statistic": 356.71,
+    "dof": 1,
+    "p_value": 1.4626234290284223e-79
+  }
+}
